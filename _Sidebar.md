@@ -1,8 +1,8 @@
-**Wiki**
+### Wiki
 
 * [Home](https://github.com/Krisanpe/GeoIACS/wiki)
 
-**Metadata**
+### Metadata
 
 * [GSAA 2007](https://github.com/Krisanpe/GeoIACS/wiki/GSAA-2007)
 * [GSAA 2008](https://github.com/Krisanpe/GeoIACS/wiki/GSAA-2008)
