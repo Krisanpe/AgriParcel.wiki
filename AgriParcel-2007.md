@@ -15,24 +15,34 @@ No available links
 | Field  | Description |
 | ------------- | ------------- |
 | `Subject` | Agriculture |
-| `Keywords` | NA |
+| `Keywords` |  |
 | `Source type` | Dataset |
 | `Language of the dataset` | English |
-| `Date Published` | NA |
-| `Dataset version number` | Version 1.0 |
-| `Date for regular update` | notPlanned |
+| `Date Published` |  |
+| `Dataset version` | Version 1.0 |
+| `Date for update` | notPlanned |
 
 
 ### Technical Information:
 
 | Field  | Description |
 | ------------- | ------------- |
-| `Spatial extent` | Content Cell |
-| `Temporal extent` | Content Cell |
-| `Projection Information` | Content Cell |
+| `Dataset coverage` | EU-28 |
+| `Temporal extent` | 2007 |
+| `Spatial extent` | _coordinate_ |
+| `Spatial representation type` | Vector |
+| `Spatial resolution` | _01:00..._ |
+| `Projection` | _EPSG..._ |
 | `Data Format` | Content Cell |
 | `Data Sources` | Content Cell |
 | `Data Quality` | Content Cell |
+
+## 
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+## 
 
 
 ### Metadata Information:
@@ -44,15 +54,11 @@ No available links
 | `Access and Distribution` | Content Cell |
 | `Maintenance Information` | Content Cell |
 
-Dataset coverage:
-
-Spatial representation type:
-
 
 ## Contact Information
 
-| Field  | Description |
-| ------------- | ------------- |
-| `Contact person` | NA |
-| `Responsible Organisation` | NA |
-| `E-mail` | NA |
+**Responsible Organisation:** [Department of Geosciences and Natural Resource Management, University of Copenhagen](https://ign.ku.dk/forskning/geografi/)
+
+**Contact Persons:** [Martin Rudbeck Jepsen](https://ign.ku.dk/english/employees/all-employees-ign/?pure=en/persons/81138) and [Kristoffer Ansbak Petersen](https://ign.ku.dk/english/employees/all-employees-ign/?pure=en/persons/436690)
+
+**E-mail:**
