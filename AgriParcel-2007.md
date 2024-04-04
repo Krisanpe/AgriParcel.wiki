@@ -10,6 +10,8 @@ No available links
 
 ## About this dataset
 
+### General Information:
+
 | Field  | Description |
 | ------------- | ------------- |
 | `Subject` | Agriculture |
@@ -20,7 +22,8 @@ No available links
 | `Dataset version number` | Version 1.0 |
 | `Date for regular update` | notPlanned |
 
-## Technical Information
+
+### Technical Information:
 
 | Field  | Description |
 | ------------- | ------------- |
@@ -32,7 +35,7 @@ No available links
 | `Data Quality` | Content Cell |
 
 
-## Metadata Information
+### Metadata Information:
 
 | Field  | Description |
 | ------------- | ------------- |
@@ -41,10 +44,15 @@ No available links
 | `Access and Distribution` | Content Cell |
 | `Maintenance Information` | Content Cell |
 
-
-
-
-
 Dataset coverage:
 
 Spatial representation type:
+
+
+## Contact Information
+
+| Field  | Description |
+| ------------- | ------------- |
+| `Contact person` | NA |
+| `Responsible Organisation` | NA |
+| `E-mail` | NA |
