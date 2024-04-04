@@ -1,6 +1,6 @@
 ## Abstract
 
-The dataset comprises anonymized and harmonized GSAA data for EU member countries, covering the year 2007.
+The dataset comprises anonymized and harmonized GSAA data for EU member countries, covering the year 2007. It should be noted that the dataset only covers countries for which data was available for the given year.
 
 
 ## Download and Links
@@ -15,10 +15,10 @@ N/A
 | Field  | Description |
 | ------------- | ------------- |
 | `Subject` | Agriculture |
-| `Keywords` |  |
+| `Keywords` | IACS, GSAA, Land Use, Agriculture, Common Agricultural Policy |
 | `Source Type` | Dataset |
 | `Language` | English |
-| `Date Published` |  |
+| `Date Published` | _Estimated Date_ |
 | `Dataset Version` | Version 1.0 |
 | `Update Frequency` | notPlanned |
 
@@ -29,20 +29,20 @@ N/A
 | ------------- | ------------- |
 | `Geographical Coverage` | EU-27 |
 | `Temporal Extent` | 2007 |
-| `Spatial Extent` | _coordinate_ |
-| `Spatial Representation type` | Vector |
+| `Spatial Extent` | _Coordinates_ |
+| `Spatial Representation Type` | Vector |
 | `Spatial Resolution` | _01:00..._ |
-| `Projection` | _EPSG..._ |
-| `Data Distribution Format` | .shp |
+| `Projection` | _Type of EPSG..._ |
+| `Distribution Format` | .shp |
 
 #
 
 > [!NOTE]
-> It should be noted that the dataset only covers countries for which data was available for the given year.
+> The AgriParcel datasets provides coverage for the EU-27 region. However, for the year 2007, it's important to note that data is available only for _**France**_. Therefore, the dataset represents a subset of the EU-27 countries for that specific year.
  
-#
 
-## License Terms:
+
+## License Terms
 
 N/A 
 
